@@ -1,0 +1,32 @@
+﻿<Window x:Class="Bookmaster.View.Windows.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bookmaster.View.Windows"
+        mc:Ignorable="d"
+        Title="Bookmaster3000" WindowStartupLocation="CenterScreen" MinHeight="720" MinWidth="1280" Height="1080" Width="1920">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+        <Menu>
+            <MenuItem Header="Файл">
+                <MenuItem Name="LoginMi" Header="Вход в систему" Click="LoginMi_Click"/>
+                <MenuItem Name="LogoutMi" Header="Выход из системы" Visibility="Collapsed" Click="LogoutMi_Click"/>
+                <MenuItem Name="CloseMi" Header="Закрыть приложение" Click="CloseMi_Click"/>
+            </MenuItem>
+            <MenuItem Visibility="Collapsed" Name="LibraryMi" Header="Библиотека">
+                <MenuItem Name="BrowseCatalogMi" Header="Просмотр каталога" Click="BrowseCatalogMi_Click"/>
+                <MenuItem Name="ManageCustomersMi" Header="Управление читателями" Click="ManageCustomersMi_Click"/>
+                <MenuItem Name="CirculationMi" Header="Управление абонементом" Click="CirculationMi_Click"/>
+                <MenuItem Name="ReportsMi" Header="Отчеты" Click="ReportsMi_Click"/>
+            </MenuItem>
+            <!--Меню-->
+        </Menu>
+        <!--Фрейм-->
+        <Frame Name="MainFrame" Grid.Row="2" Margin="20" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
